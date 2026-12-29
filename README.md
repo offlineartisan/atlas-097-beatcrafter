@@ -1,10 +1,16 @@
 # atlas-097-beatcrafter
 
-Live MIDI drum pattern generator
+**Scatter drums** · Vary beat timing, omissions and probability.
+
+![Atlas 097 Scatter drums CLAP editor with Density, Ghost, Swing and Seed controls](docs/screenshot.png)
+
+[More in Drums and beats](https://github.com/offlineartisan/gedk-atlas#drums-and-beats) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [innermost47/beatcrafter](https://github.com/innermost47/beatcrafter) (MIT) as a real-time stereo CLAP plugin (Sampler / MIDI / Utility) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Live MIDI drum pattern generator
 
 ## Download (Linux & macOS CLAP)
 
