@@ -1,6 +1,6 @@
 [package]
 name = "atlas-097-beatcrafter"
-version = "0.3.0"
+version = "0.4.0"
 edition = "2024"
 license = "MIT"
 description = "Live MIDI drum pattern generator"
